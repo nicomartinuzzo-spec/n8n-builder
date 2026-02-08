@@ -1,0 +1,8 @@
+# n8n MCP config (contains API keys)
+.mcp.json
+
+# Claude local files
+.claude/
+
+# OS files
+.DS_Store
